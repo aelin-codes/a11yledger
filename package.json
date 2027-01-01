@@ -1,0 +1,22 @@
+{
+  "name": "a11yledger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Accessibility regression monitoring and client-ready evidence reports for web agencies.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "reset": "node scripts/reset-db.js",
+    "test": "node --test test/*.test.js",
+    "smoke": "node scripts/smoke.js",
+    "e2e": "node scripts/e2e-ui.mjs",
+    "visual": "node scripts/visual-check.mjs"
+  },
+  "engines": { "node": ">=22.5" },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "cheerio": "^1.1.2",
+    "playwright-core": "^1.66.1"
+  }
+}

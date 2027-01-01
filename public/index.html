@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A11yLedger — Accessibility evidence for web agencies</title>
+  <meta name="description" content="A11yLedger is accessibility regression monitoring and white-label evidence reports for web agencies. Browser scans with axe-core, manual QA ledger, and client-ready regressions reports. Honest limits, no compliance guarantees.">
+  <meta name="theme-color" content="#15211D">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A11yLedger — Turn accessibility risk into a retainer you can prove">
+  <meta property="og:description" content="Run axe-core scans, catch new accessibility regressions, record manual QA and send white-label evidence reports your clients can act on.">
+  <meta property="og:site_name" content="A11yLedger">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A11yLedger — Accessibility evidence for web agencies">
+  <meta name="twitter:description" content="Accessibility regression monitoring + client-ready evidence reports for web agencies.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23D8F26B'/%3E%3Cpath d='M8.5 10.5h9M8.5 15h6' stroke='%2315211D' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='m12.5 21 3.1 3.1 6.6-6.6' stroke='%2315211D' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <link rel="stylesheet" href="/css/app.css">
+  <link rel="stylesheet" href="/css/report.css">
+</head>
+<body>
+  <a class="skip-link" href="#app" style="position:absolute;left:-9999px;top:0;z-index:999;background:#15211D;color:#fff;padding:10px 14px;border-radius:0 0 10px 0" onfocus="this.style.left='0'" onblur="this.style.left='-9999px'">Skip to content</a>
+  <div id="app" aria-live="polite">
+    <div class="page-loading"><span class="spinner"></span><p>Loading A11yLedger…</p></div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="drawer-root"></div>
+  <div id="toast-root" role="status" aria-live="polite"></div>
+  <noscript>
+    <div style="max-width:620px;margin:60px auto;padding:0 24px;font-family:system-ui,sans-serif;text-align:center">
+      <h1 style="font-size:32px">A11yLedger needs JavaScript</h1>
+      <p style="color:#555;line-height:1.6">The dashboard, live scan runner and client report viewer are a JavaScript app. Enable JavaScript in your browser to continue.</p>
+    </div>
+  </noscript>
+  <script src="/guides.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
